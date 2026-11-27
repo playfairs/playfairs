@@ -2,8 +2,6 @@
 
 ![](https://komarev.com/ghpvc/?username=playfairs)
 
----
-
 ### **proud projs**
 > 1. [AsterIDE](https://asteride.dev) ([GitHub](https://github.com/playfairs/AsterIDE)) - A Simple Text Editor written in Rust.
 > 2. [playfairs.cc](https://playfairs.cc) - Personal website
