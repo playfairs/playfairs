@@ -14,12 +14,8 @@
 ### **side projs**
 > 1. [dumbassdog.com](https://dumbassdog.com) - The greatest website you've ever seen.
 > 2. [vortex](https://vortex.playfairs.cc) - Another shitty all-in-one discord bot written in Python.
-> 3. [webstorm](https://github.com/playfairs/webstorm) - a dogshit cli webhook tool for discord webhooks
-> 4. [fsscan](https://github.com/playfairs/fsscan) - A simple File System Scanner written in Go, for Linux and macOS.
-> 5. [ByteBuilder](https://github.com/playfairs/ByteBuilder) - A simple C++ tool for generating files of any size with custom content.
-> 6. [snek](https://github.com/playfairs/snek) - A simple snake game written in C.
-> 7. [rv](https://rv.playfairs.cc) - A repository view counter.
-> 8. [NSFreeway](https://github.com/playfairs/NSFreeway) - A service written in Swift to hide the Traffic Light window buttons on macOS.
+> 3. [fsscan](https://github.com/playfairs/fsscan) - A simple File System Scanner written in Go, for Linux and macOS.
+> 4. [snek](https://github.com/playfairs/snek) - A simple snake game written in C.
 
 ### **socials**
 > 1. [Main GitLab](https://gitlab.com/repolish)
